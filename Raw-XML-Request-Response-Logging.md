@@ -1,5 +1,3 @@
-# Raw XML Request/Response Logging
-
 ## Overview
 
 The ONVIF server includes a comprehensive XML logging feature for debugging purposes. This feature logs both incoming SOAP requests and outgoing SOAP responses to external storage, organized by client IP address.
